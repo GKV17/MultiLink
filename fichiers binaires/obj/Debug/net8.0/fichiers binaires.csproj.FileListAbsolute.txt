@@ -1,0 +1,17 @@
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\fichiers binaires.deps.json
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\fichiers binaires.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\fichiers binaires.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\constantes.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\Core.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\constantes.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\bin\Debug\net8.0\Core.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.csproj.AssemblyReference.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.AssemblyInfoInputs.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.AssemblyInfo.cs
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.csproj.CoreCompileInputs.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers.35614929.Up2Date
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\refint\fichiers binaires.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\fichiers binaires.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\fichiers binaires\obj\Debug\net8.0\ref\fichiers binaires.dll

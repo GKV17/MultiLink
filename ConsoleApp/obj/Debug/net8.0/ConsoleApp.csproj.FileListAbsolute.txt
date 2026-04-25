@@ -1,0 +1,22 @@
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\ConsoleApp.exe
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\ConsoleApp.deps.json
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\ConsoleApp.runtimeconfig.json
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\ConsoleApp.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\ConsoleApp.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\constantes.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\Core.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\fichiers binaires.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\Core.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\fichiers binaires.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\bin\Debug\net8.0\constantes.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.AssemblyInfo.cs
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.Up2Date
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\refint\ConsoleApp.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ConsoleApp.genruntimeconfig.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\ConsoleApp\obj\Debug\net8.0\ref\ConsoleApp.dll

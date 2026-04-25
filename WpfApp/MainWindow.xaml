@@ -1,0 +1,116 @@
+﻿<Window x:Class="PSProject.WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Система управления спецификациями" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="3"/>
+            <Setter Property="Padding" Value="8,4"/>
+            <Setter Property="MinWidth" Value="90"/>
+        </Style>
+        <Style TargetType="DataGrid">
+            <Setter Property="AutoGenerateColumns" Value="False"/>
+            <Setter Property="CanUserAddRows" Value="False"/>
+            <Setter Property="SelectionMode" Value="Single"/>
+            <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+            <Setter Property="AlternatingRowBackground" Value="#F5F5F5"/>
+            <Setter Property="IsReadOnly" Value="True"/>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel>
+        <!-- ===== МЕНЮ ===== -->
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_Файл">
+                <MenuItem Header="_Создать…"  Click="MenuCreate_Click"/>
+                <MenuItem Header="_Открыть…"  Click="MenuOpen_Click"/>
+                <Separator/>
+                <MenuItem Header="_Выход"     Click="MenuExit_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Правка">
+                <MenuItem Header="_Добавить компонент…"   Click="MenuAddComponent_Click"/>
+                <MenuItem Header="_Удалить компонент"      Click="MenuDeleteComponent_Click"/>
+                <MenuItem Header="_Восстановить компонент" Click="MenuRestoreComponent_Click"/>
+                <Separator/>
+                <MenuItem Header="_Спецификация компонента…" Click="MenuEditSpec_Click"/>
+                <Separator/>
+                <MenuItem Header="Восстановить _все"  Click="MenuRestoreAll_Click"/>
+                <MenuItem Header="_Усечь (Truncate)"  Click="MenuTruncate_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Просмотр">
+                <MenuItem Header="Список _компонентов"  Click="MenuViewList_Click"/>
+                <MenuItem Header="_Спецификация…"       Click="MenuViewSpec_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Справка">
+                <MenuItem Header="О программе" Click="MenuAbout_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <!-- ===== STATUS BAR ===== -->
+        <StatusBar DockPanel.Dock="Bottom">
+            <StatusBarItem>
+                <TextBlock x:Name="StatusText" Text="База данных не открыта"/>
+            </StatusBarItem>
+        </StatusBar>
+
+        <!-- ===== TOOLBAR ===== -->
+        <ToolBar DockPanel.Dock="Top">
+            <Button Content="Создать"     Click="MenuCreate_Click"    ToolTip="Создать новую БД"/>
+            <Button Content="Открыть"     Click="MenuOpen_Click"      ToolTip="Открыть БД"/>
+            <Separator/>
+            <Button Content="Добавить"    Click="MenuAddComponent_Click" ToolTip="Добавить компонент"/>
+            <Button Content="Удалить"     Click="MenuDeleteComponent_Click" ToolTip="Удалить компонент"/>
+            <Button Content="Спецификация" Click="MenuEditSpec_Click"  ToolTip="Редактировать спецификацию"/>
+            <Separator/>
+            <Button Content="Усечь"       Click="MenuTruncate_Click"  ToolTip="Truncate - физическое удаление"/>
+            <Button Content="Обновить"    Click="RefreshButton_Click" ToolTip="Обновить список"/>
+        </ToolBar>
+
+        <!-- ===== SPLITTER ===== -->
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="5"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Список компонентов -->
+            <GroupBox Header="Компоненты" Grid.Column="0" Margin="4">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,4,0,0">
+                        <Button Content="Добавить"    Click="MenuAddComponent_Click"/>
+                        <Button Content="Удалить"     Click="MenuDeleteComponent_Click"/>
+                        <Button Content="Восстановить" Click="MenuRestoreComponent_Click"/>
+                    </StackPanel>
+                    <DataGrid x:Name="ComponentsGrid" SelectionChanged="ComponentsGrid_SelectionChanged">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Наименование" Binding="{Binding Name}" Width="*"/>
+                            <DataGridTextColumn Header="Тип"          Binding="{Binding TypeName}" Width="80"/>
+                            <DataGridTextColumn Header="Статус"       Binding="{Binding Status}"   Width="70"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </GroupBox>
+
+            <GridSplitter Grid.Column="1" Width="5" HorizontalAlignment="Stretch"/>
+
+            <!-- Спецификация выбранного компонента -->
+            <GroupBox Header="Спецификация" Grid.Column="2" Margin="4">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,4,0,0">
+                        <Button Content="Редактировать" Click="MenuEditSpec_Click"/>
+                        <Button Content="Удалить из спец." Click="DeleteFromSpec_Click"/>
+                    </StackPanel>
+                    <DataGrid x:Name="SpecGrid">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Компонент" Binding="{Binding ComponentName}" Width="*"/>
+                            <DataGridTextColumn Header="Тип"       Binding="{Binding TypeName}"      Width="70"/>
+                            <DataGridTextColumn Header="Кол-во"    Binding="{Binding Qty}"            Width="60"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </GroupBox>
+        </Grid>
+    </DockPanel>
+</Window>

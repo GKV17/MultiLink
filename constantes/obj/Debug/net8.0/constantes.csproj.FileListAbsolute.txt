@@ -1,0 +1,15 @@
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\bin\Debug\net8.0\constantes.deps.json
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\bin\Debug\net8.0\constantes.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\bin\Debug\net8.0\constantes.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\bin\Debug\net8.0\Core.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\bin\Debug\net8.0\Core.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.csproj.AssemblyReference.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.AssemblyInfoInputs.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.AssemblyInfo.cs
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.csproj.CoreCompileInputs.cache
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.csproj.Up2Date
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\refint\constantes.dll
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\constantes.pdb
+C:\Users\GABA Kossi Vivien\OneDrive\Documents\4 семестр\Технологии и методы программирования\Code\MultiLink\constantes\obj\Debug\net8.0\ref\constantes.dll

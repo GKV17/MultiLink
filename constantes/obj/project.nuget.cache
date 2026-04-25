@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "kqLQrc8Gpgw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\GABA Kossi Vivien\\OneDrive\\Documents\\4 семестр\\Технологии и методы программирования\\Code\\MultiLink\\constantes\\constantes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\GABA Kossi Vivien\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.26\\microsoft.windowsdesktop.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\GABA Kossi Vivien\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.26\\microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\GABA Kossi Vivien\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}
